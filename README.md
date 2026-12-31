@@ -1,8 +1,15 @@
 # CTR VR
 
-An unofficial Windows native/SteamVR mod for Crash Team Racing: Turbocharged,
-with stereoscopic worlds, configurable driving controls, original-art HUD,
-Photo/freecam and Creator recording tools.
+An unofficial VR mod for Crash Team Racing: Turbocharged with stereo racing, configurable driving controls, Photo mode and Creator recording tools.
+
+## Download
+
+- **Windows or Steam Frame streaming from a PC** — [Download v0.3.1 for Windows](https://github.com/CR4zyHoBb1T52P1Ck/CTR-VR/releases/download/v0.3.1/ctr-vr-v0.3.1-windows-x86.zip). You need your own compatible raw NTSC-U disc BIN. [Install and preserve progress](#install-and-preserve-progress).
+- **Playing locally on Steam Frame** — [Read the Frame guide first](docs/FRAME_BETA_INSTALL.md). This Proton beta updates a working local VR installation. Choose **one** [Frame build](#steam-frame-standalone-beta). Build 42 has headset test results. Build 46 still needs headset testing.
+
+Back up your existing setup before updating. The source ZIPs are for building the mod.
+
+## Windows PCVR
 
 **v0.3.1 - Theatre and Creator Studio** is available. Download the
 [Windows package and complete matching source](https://github.com/CR4zyHoBb1T52P1Ck/CTR-VR/releases/tag/v0.3.1),
@@ -80,6 +87,8 @@ complete 3D Garage. See the release notes for scope and limitations.
 
 ## Install and preserve progress
 
+**Windows only.** For local Steam Frame updates, follow the [Frame installation and rollback guide](docs/FRAME_BETA_INSTALL.md).
+
 Use the versioned Windows ZIP in a **new writable folder**, keep all files together, and verify its SHA-256 against the matching checksum file. Open **CTR VR Launcher.exe**, add your own compatible raw NTSC-U disc BIN, connect the headset/controllers, and choose **Play in VR** or **Flatscreen**. No retail game data or personal saves are included. The first-launch headset guide explains controls.
 
 Index right thumbstick **click** is Start/pause; left thumbstick **click** pauses and opens VR settings. Quick Access has hand calibration, grip-status visibility and Wheel Steering + Gesture Attacks (multi controller input). The launcher Controls page lists tested and untested input paths. Clutch-pedal/button reverse is separate from wheel D-pad weapons. Select other raw SDL wheels under Input Devices; device changes require fresh calibration and mapping. Launcher Appearance is collapsed at the bottom of Customize and ignores mouse-wheel opacity changes. See the [controls reference](docs/RELEASE_v0.1.0.md#essential-controls).
@@ -94,11 +103,10 @@ Launcher/tooling uses MIT terms; the native integration is GPL-3.0-or-later. Dep
 
 Use Feedback to preview/export an allowlisted summary and deliberately open a GitHub issue draft. There is no automatic upload, token storage or report-to-code automation. External testing evidence is reviewed with the owner before acting; see [community feedback boundaries](docs/COMMUNITY_FEEDBACK.md).
 
-[Support Devon](https://ko-fi.com/devdoesdevthings) Â· [Project and issues](https://github.com/CR4zyHoBb1T52P1Ck/CTR-VR) Â· [Proposed updates](docs/PUBLIC_ROADMAP.md)
+[Support Devon](https://ko-fi.com/devdoesdevthings) · [Project and issues](https://github.com/CR4zyHoBb1T52P1Ck/CTR-VR) · [Proposed updates](docs/PUBLIC_ROADMAP.md)
 
 ## Release repository
 
 This public repository contains reviewed player documentation and release
-records. Download both the Windows package and its named complete source ZIP
-from Releases. GitHub's automatic source-code archives contain only this
+records. For development, get the matching source ZIP from the release assets. GitHub's automatic source-code archives contain only this
 documentation tree; see [complete corresponding source](SOURCE.md).
