@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.3.2-frame-beta.1 • Steam Frame standalone beta
+
+- Resume standalone testing with a projection candidate and a separate headset-tested fallback.
+- Include matched renderer selectors, controller inputs and a read-only installation checker.
+- Improve vertex reuse, draw submission and offscreen rejection. Keep in-game timing and presentation measurements separate.
+- Extend the shutdown journal in build 46. Document rollback and the remaining gap to native 72 Hz.
+
+[Release notes](docs/RELEASE_v0.3.2-frame-beta.1.md) · [Installation](docs/FRAME_BETA_INSTALL.md)
+
 # v0.3.2-frame-preview.1 — 22 November 2026
 
 ## Published checkpoint

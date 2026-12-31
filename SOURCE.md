@@ -1,5 +1,14 @@
 # Complete corresponding source
 
+## Standalone Steam Frame pre-1.0 beta
+
+Download [ctr-vr-v0.3.2-frame-beta.1-source.zip](https://github.com/CR4zyHoBb1T52P1Ck/CTR-VR/releases/download/v0.3.2-frame-beta.1/ctr-vr-v0.3.2-frame-beta.1-source.zip) and verify [SHA256SUMS.txt](https://github.com/CR4zyHoBb1T52P1Ck/CTR-VR/releases/download/v0.3.2-frame-beta.1/SHA256SUMS.txt).
+Extract the entire archive and follow BUILD-SOURCE.md. Modes 46 and 42 use the same source bundle.
+Keep the matching CTR-Frame-Trial.txt from the player overlay. See [installation](docs/FRAME_BETA_INSTALL.md).
+The automatic source links on GitHub contain the documentation repository.
+
+## Stable PC VR
+
 Download [ctr-vr-v0.3.1-source.zip](https://github.com/CR4zyHoBb1T52P1Ck/CTR-VR/releases/download/v0.3.1/ctr-vr-v0.3.1-source.zip)
 from the same release as the Windows package. Verify its SHA-256 against the
 release's SHA256SUMS.txt, extract the entire archive, and read BUILD-SOURCE.md.

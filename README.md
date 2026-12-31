@@ -31,34 +31,26 @@ Classic framing. In OBS record **CTR VR Capture**, not the headset mirror.
 144 Hz remains EXPERIMENTAL.** Set headset Hz before launch and follow the
 [refresh guide](docs/FRAME_RATE_GUIDE.md). Heavy races, Creator Capture and OBS can
 still cause slowdowns; this release does not claim that all timing issues are fixed.
-Standalone Frame VR also remains experimental and too slow for supported play.
+For standalone Steam Frame, use the separate 72 Hz beta profile below.
 
 Earlier working releases remain available as rollback. Full custom eight-racer
 tracks, complete Garage, multiplayer and genuine game-state/audio replay remain
 [roadmap work](docs/PUBLIC_ROADMAP.md), separate from the useful Theatre tools now shipped.
 
-## Standalone Steam Frame preview and hardware hiatus
+## Steam Frame standalone beta
 
-**22 November 2026:** the [last owner-tested standalone Frame build](https://github.com/CR4zyHoBb1T52P1Ck/CTR-VR/releases/tag/v0.3.2-frame-preview.1)
-is available as an experimental update overlay, with complete matching source.
-Read the [detailed progress/blocker report and personal update](docs/RELEASE_v0.3.2-frame-preview.1.md)
-and [installation/rollback limits](docs/FRAME_PREVIEW_INSTALL.md).
+**[Early Release – Pre-1.0 Standalone Build Beta Test](https://github.com/CR4zyHoBb1T52P1Ck/CTR-VR/releases/tag/v0.3.2-frame-beta.1)** • v0.3.2-frame-beta.1
 
-Devon's Frame has stopped charging. Valve support has been contacted; repair/RMA
-is unresolved. **Standalone Frame testing and development are paused indefinitely.**
-This is the last standalone Frame update for the foreseeable future, with apologies
-and thanks to everyone trying, playing and supporting the mod. No return date is
-promised. Other PC/Index acceptance and testable projects may continue separately.
+Standalone work has resumed. Play locally through Proton with PC streaming off.
+This update requires your own game data and an existing compatible VR setup.
+Read the [installation and rollback guide](docs/FRAME_BETA_INSTALL.md) before copying files.
 
-The final Cortex Castle test held a 100% game clock and 71.995 native updates/s,
-but averaged 36.468 submitted world stereo pairs/s at a 72 Hz target. The owner
-reported slightly steadier presentation; **native 72/90/120 Hz standalone VR is
-not achieved**. The preview rejects 64.52% of opaque vertices while preserving
-configured AA/100% eye scale. Later untested batching changes are excluded.
+- [Build 46](https://github.com/CR4zyHoBb1T52P1Ck/CTR-VR/releases/download/v0.3.2-frame-beta.1/ctr-vr-v0.3.2-frame-beta.1-build-46.zip) is the new projection candidate. Headset validation is pending.
+- [Build 42](https://github.com/CR4zyHoBb1T52P1Ck/CTR-VR/releases/download/v0.3.2-frame-beta.1/ctr-vr-v0.3.2-frame-beta.1-build-42.zip) is the headset-tested fallback. It averaged 43.85 submitted stereo pairs/s in one Cortex Castle lap at a 72 Hz target.
 
-[v0.3.1 remains the stable PC/Index download](https://github.com/CR4zyHoBb1T52P1Ck/CTR-VR/releases/tag/v0.3.1)
-and is unchanged. The preview needs an existing compatible Frame/Proton setup;
-it is not a complete game, native SteamOS port or universal installer.
+The game can run at normal speed while the picture is still choppy. **Native 72 Hz remains a goal.**
+See the [test notes and performance figures](docs/RELEASE_v0.3.2-frame-beta.1.md) and [matching source](SOURCE.md).
+The [November preview](https://github.com/CR4zyHoBb1T52P1Ck/CTR-VR/releases/tag/v0.3.2-frame-preview.1) and stable PC releases remain available.
 
 ## Play your way
 

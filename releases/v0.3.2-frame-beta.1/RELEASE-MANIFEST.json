@@ -1,0 +1,34 @@
+{
+  "title": "CTR VR for Steam Frame | Early Release – Pre-1.0 Standalone Build Beta Test",
+  "tag": "v0.3.2-frame-beta.1",
+  "prerelease": true,
+  "stablePCVR": "v0.3.1",
+  "platform": "Steam Frame standalone VR via Proton",
+  "required": "Existing compatible game folder and player-provided game data",
+  "native72HzQualified": false,
+  "gameDataIncluded": false,
+  "sourceAsset": "ctr-vr-v0.3.2-frame-beta.1-source.zip",
+  "sourceSha256": "9c34edf9cc0384cbbb37485ec917b4791466c0fe729aff866d1a5425fc68e978",
+  "variants": {
+    "46": {
+      "asset": "ctr-vr-v0.3.2-frame-beta.1-build-46.zip",
+      "executableSha256": "ae42b0466ad44b881128cda686472f7821ea856abf9b9df5c7769997219b7883",
+      "rebuiltSha256": "34ebab6bab63945248e576c0ccc2c2229e17ebf93e35810e2c32cf92f7961014",
+      "headsetLap": false,
+      "matchedCompilationInputs": 919,
+      "profileSelector": "ctr72-v65:lazymaplebody",
+      "fileChecksPassed": true,
+      "activationCheckedWithoutLaunching": true
+    },
+    "42": {
+      "asset": "ctr-vr-v0.3.2-frame-beta.1-build-42.zip",
+      "executableSha256": "9f8afc529efad2b9a8d338733e3378d1f2a2cc041a0842d4ca728cfdd94cbbd9",
+      "rebuiltSha256": "33cc2ef9a04766f3206924ac2f70d863aca53d970061c14fda0d95987fdce128",
+      "headsetLap": true,
+      "matchedCompilationInputs": 919,
+      "profileSelector": "ctr72-v61:lazybreezebody",
+      "fileChecksPassed": true,
+      "activationCheckedWithoutLaunching": true
+    }
+  }
+}

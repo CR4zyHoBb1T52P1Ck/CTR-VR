@@ -1,0 +1,40 @@
+{
+  "tag": "v0.3.2-frame-beta.1",
+  "sourceZip": "ctr-vr-v0.3.2-frame-beta.1-source.zip",
+  "freshArchiveExtraction": true,
+  "cleanBuilds": [
+    46,
+    42
+  ],
+  "toolchain": "Visual Studio 18 2026 Win32 Release",
+  "cpuTests": {
+    "configuration": "46, including shared base regressions",
+    "passed": 59,
+    "failed": 0
+  },
+  "variants": {
+    "46": {
+      "asset": "ctr-vr-v0.3.2-frame-beta.1-build-46.zip",
+      "executableSha256": "ae42b0466ad44b881128cda686472f7821ea856abf9b9df5c7769997219b7883",
+      "rebuiltSha256": "34ebab6bab63945248e576c0ccc2c2229e17ebf93e35810e2c32cf92f7961014",
+      "headsetLap": false,
+      "matchedCompilationInputs": 919,
+      "profileSelector": "ctr72-v65:lazymaplebody",
+      "fileChecksPassed": true,
+      "activationCheckedWithoutLaunching": true
+    },
+    "42": {
+      "asset": "ctr-vr-v0.3.2-frame-beta.1-build-42.zip",
+      "executableSha256": "9f8afc529efad2b9a8d338733e3378d1f2a2cc041a0842d4ca728cfdd94cbbd9",
+      "rebuiltSha256": "33cc2ef9a04766f3206924ac2f70d863aca53d970061c14fda0d95987fdce128",
+      "headsetLap": true,
+      "matchedCompilationInputs": 919,
+      "profileSelector": "ctr72-v61:lazybreezebody",
+      "fileChecksPassed": true,
+      "activationCheckedWithoutLaunching": true
+    }
+  },
+  "comparison": "Checked project compilation inputs after path relocation and line-ending normalization. Published executables come from the original builds. Rebuilt hashes may differ with paths and metadata.",
+  "runtimeTest": "Only build 42 has a measured headset lap from these two. Build 46 remains a candidate.",
+  "profileTests": "Both native argument readers accepted the generated launch profiles and matching selector. Missing, swapped and CRLF markers did not activate the optimized path. No game started by these checks."
+}
