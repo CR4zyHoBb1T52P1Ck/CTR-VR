@@ -1,5 +1,10 @@
 # CTR VR
 
+> [!WARNING]
+> **Download CTR VR only from [my official GitHub releases](https://github.com/CR4zyHoBb1T52P1Ck/CTR-VR/releases).**
+>
+> I've received reports that third-party copies of my mods may contain malware or phishing links. I haven't independently verified those reports. If you downloaded a copy elsewhere, please don't run it. Get a fresh copy from **github.com/CR4zyHoBb1T52P1Ck/CTR-VR** and avoid sign-in prompts from mirrors or repacks. Please be careful, everyone. Thank you for looking out for each other. 💖
+
 An unofficial VR mod for Crash Team Racing: Turbocharged with stereo racing, configurable driving controls, Photo mode and Creator recording tools.
 
 ## Download
